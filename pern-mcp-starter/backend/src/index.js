@@ -18,9 +18,9 @@ app.use('/mcp', mcpRoutes);
 
 // Health check
 app.get('/health', (req, res) => {
-    res.json({ status: 'OK', message: 'Backend is running' });
+    res.json({ status: 'OK', message: 'Backend is running successfully' });
 });
 
 app.listen(PORT, () => {
-    console.log(`Server is running on port ${PORT}`);
+    console.log(`The Server is running on port ${PORT}`);
 });
